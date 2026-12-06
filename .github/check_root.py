@@ -32,6 +32,8 @@ ALLOWED_DIRS = frozenset({
 ALLOWED_FILES = (
     ".*",
     "README.md", "LICENSE", "CITATION.cff", "Dockerfile", "Makefile", "pyproject.toml",
+    # the rules for agents; CLAUDE.md only imports AGENTS.md
+    "AGENTS.md", "CLAUDE.md",
     # the CC BY 4.0 licence of the prose, the paper and the data; LICENSE is the MIT licence of the code
     "LICENSE-TEXT.md",
     # the claims and their tables, which the article links to
