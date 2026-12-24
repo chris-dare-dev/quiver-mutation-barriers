@@ -3,7 +3,7 @@ name = "quiver-mutation-barriers"
 version = "1.0"
 description = "Tasks, batches and records behind the claims of 'How High Must a Mutation Path Climb?'"
 requires-python = ">=3.11"
-license = "MIT"
+license = "LicenseRef-MITNC-1.1"
 dependencies = []
 
 # What the scheduler (src/taskbatch/) is told about this repository: see src/taskbatch/PROTOCOL.md.

@@ -193,7 +193,7 @@ The root holds four folders: `research/` (the notes, the scripts behind them, th
 | [src/bookkeeping/](src/bookkeeping/) | The script that rewrote references in the stored results, the archive builder, the builder of `data/claims/expected.json`, the generator of the claim tables, and `adopt.py`, which copies the records of a finished run into `data/records/` |
 | [tests/](tests/) | Tests of the core, the runner, the registry and the scheduler |
 | `Makefile`, `Dockerfile`, `pyproject.toml`, `.python-version`, `.github/workflows/` | Targets, container, lint settings, the interpreter, continuous integration |
-| [LICENSE](LICENSE), [LICENSE-TEXT.md](LICENSE-TEXT.md) | MIT for code; CC BY 4.0 for prose, paper and data |
+| [LICENSE](LICENSE), [LICENSE-TEXT.md](LICENSE-TEXT.md) | MITNC-1.1 for code; CC BY 4.0 for prose, paper and data |
 | [CITATION.cff](CITATION.cff) | How to cite |
 
 **Two clicks.** The data for a figure: [CLAIMS.md](CLAIMS.md#article-sections-and-figures) → the file. The proof certificate for a theorem: the table above → the log (after unpacking the archive), or [CLAIMS.md](CLAIMS.md#the-status-table-row-by-row) → the command that regenerates it.
@@ -243,7 +243,7 @@ Download the archive `mutation-barriers-data-v1.tar.xz` from the release page (T
 
 ## Licence and citation
 
-Code: [MIT](LICENSE). Text (notes, paper, this guide) and data: [CC BY 4.0](LICENSE-TEXT.md). Citation metadata: [CITATION.cff](CITATION.cff). The papers the notes cite are not included.
+Code: [MIT + No Capture License, MITNC-1.1](LICENSE), source-available. Text (notes, paper, this guide) and data: [CC BY 4.0](LICENSE-TEXT.md). Citation metadata: [CITATION.cff](CITATION.cff). The papers the notes cite are not included.
 
 ## A note on method
 

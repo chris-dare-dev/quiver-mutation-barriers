@@ -6,7 +6,7 @@
 -->
 [![CI](https://github.com/chris-dare-dev/quiver-mutation-barriers/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/chris-dare-dev/quiver-mutation-barriers/actions/workflows/tests.yml)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
-[![Code: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
+[![Code: MITNC-1.1](https://img.shields.io/badge/code-MITNC--1.1-green.svg)](LICENSE)
 [![Text and data: CC BY 4.0](https://img.shields.io/badge/text%20%26%20data-CC%20BY%204.0-green.svg)](LICENSE-TEXT.md)
 [![Status](https://img.shields.io/badge/status-no%20human%20review-orange.svg)](#status)
 [![Last commit](https://img.shields.io/github/last-commit/chris-dare-dev/quiver-mutation-barriers.svg)](https://github.com/chris-dare-dev/quiver-mutation-barriers/commits)
